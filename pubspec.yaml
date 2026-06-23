@@ -1,0 +1,42 @@
+name: driving_aid_deaf
+description: "Driving Aid for Deaf"
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  mqtt_client: ^10.4.0
+
+  # UI
+  cupertino_icons: ^1.0.6
+
+  # Device Features
+  vibration: ^2.0.1
+  audioplayers: ^5.2.1
+  image_picker: ^1.2.1
+
+  # 🔥 Firebase
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.7.7
+
+  # 🔵 Supabase (sementara jangan dihapus dulu)
+  supabase_flutter: ^2.12.4
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logodrivingaid.png
+    - .env

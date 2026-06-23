@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611366586685",
+    "project_id": "driving-aid-for-deaf",
+    "storage_bucket": "driving-aid-for-deaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611366586685:android:dbe3fc92fb0b37889e5d54",
+        "android_client_info": {
+          "package_name": "com.example.drivingfordeaf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF0hYupfVq3HnaxnitJ_WSRegRnlXtY0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
